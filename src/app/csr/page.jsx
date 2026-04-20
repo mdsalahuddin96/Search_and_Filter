@@ -20,7 +20,7 @@ const CSRPage = () => {
   const handleSearch = () => {
     if (searchInp.trim()) {
       const expectedFoods = foods.filter((food) =>
-        food.name.toLowerCase().includes(searchInp.toLowerCase()),
+        food.dish_name.toLowerCase().includes(searchInp.toLowerCase()),
       );
       setFilteredData(expectedFoods);
     }

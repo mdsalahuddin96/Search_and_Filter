@@ -17,7 +17,7 @@ const Header = () => {
         },
         {
             href:'/ssr',
-            text:'SSR'
+            text:'Food SSR'
         }
         
     ]

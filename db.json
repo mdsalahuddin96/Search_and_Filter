@@ -2,92 +2,92 @@
   "foods": [
     {
       "id": 1,
-      "name": "Chicken Biryani",
+      "dish_name": "Chicken Biryani",
       "category": "Rice",
       "price": 250,
       "rating": 4.8,
-      "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d",
+      "image_link": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d",
       "description": "Aromatic basmati rice cooked with spicy chicken and herbs."
     },
     {
       "id": 2,
-      "name": "Beef Burger",
+      "dish_name": "Beef Burger",
       "category": "Fast Food",
       "price": 180,
       "rating": 4.5,
-      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349",
+      "image_link": "https://images.unsplash.com/photo-1550547660-d9450f859349",
       "description": "Juicy beef burger with cheese and fresh vegetables."
     },
     {
       "id": 3,
-      "name": "Pizza Margherita",
+      "dish_name": "Pizza Margherita",
       "category": "Fast Food",
       "price": 350,
       "rating": 4.6,
-      "image": "https://images.unsplash.com/photo-1548365328-9f547fb0953a",
+      "image_link": "https://images.unsplash.com/photo-1548365328-9f547fb0953a",
       "description": "Classic Italian pizza with tomato sauce and mozzarella."
     },
     {
       "id": 4,
-      "name": "Grilled Chicken",
+      "dish_name": "Grilled Chicken",
       "category": "Healthy",
       "price": 300,
       "rating": 4.7,
-      "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+      "image_link": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
       "description": "Tender grilled chicken with herbs and spices."
     },
     {
       "id": 5,
-      "name": "Fried Rice",
+      "dish_name": "Fried Rice",
       "category": "Rice",
       "price": 200,
       "rating": 4.3,
-      "image": "https://images.unsplash.com/photo-1604908554020-3c0d9e9b6e8d",
+      "image_link": "https://images.unsplash.com/photo-1604908554020-3c0d9e9b6e8d",
       "description": "Delicious fried rice with vegetables and egg."
     },
     {
       "id": 6,
-      "name": "Chicken Shawarma",
+      "dish_name": "Chicken Shawarma",
       "category": "Street Food",
       "price": 150,
       "rating": 4.4,
-      "image": "https://images.unsplash.com/photo-1617191518003-efb2c9d8f8c1",
+      "image_link": "https://images.unsplash.com/photo-1617191518003-efb2c9d8f8c1",
       "description": "Middle Eastern wrap filled with grilled chicken."
     },
     {
       "id": 7,
-      "name": "Pasta Alfredo",
+      "dish_name": "Pasta Alfredo",
       "category": "Italian",
       "price": 320,
       "rating": 4.5,
-      "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e",
+      "image_link": "https://images.unsplash.com/photo-1525755662778-989d0524087e",
       "description": "Creamy Alfredo pasta with parmesan cheese."
     },
     {
       "id": 8,
-      "name": "Fish Curry",
+      "dish_name": "Fish Curry",
       "category": "Curry",
       "price": 280,
       "rating": 4.6,
-      "image": "https://images.unsplash.com/photo-1625943555419-56a2cb596640",
+      "image_link": "https://images.unsplash.com/photo-1625943555419-56a2cb596640",
       "description": "Spicy traditional fish curry."
     },
     {
       "id": 9,
-      "name": "French Fries",
+      "dish_name": "French Fries",
       "category": "Snacks",
       "price": 120,
       "rating": 4.2,
-      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f",
+      "image_link": "https://images.unsplash.com/photo-1576107232684-1279f390859f",
       "description": "Crispy golden potato fries."
     },
     {
       "id": 10,
-      "name": "Chocolate Cake",
+      "dish_name": "Chocolate Cake",
       "category": "Dessert",
       "price": 220,
       "rating": 4.9,
-      "image": "https://images.unsplash.com/photo-1605478033367-3b6a2d6e1b5b",
+      "image_link": "https://images.unsplash.com/photo-1605478033367-3b6a2d6e1b5b",
       "description": "Rich and moist chocolate cake."
     }
   ]
