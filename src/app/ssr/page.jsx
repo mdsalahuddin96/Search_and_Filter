@@ -1,7 +1,7 @@
 import FilterFood from "@/components/FilterFood";
 import FoodCard from "@/components/FoodCard";
 import SearchFood from "@/components/SearchFood";
-import React from "react";
+import React, { Suspense } from "react";
 
 const getFoods = async (category = "", search = "") => {
   const res = await fetch(
@@ -11,12 +11,15 @@ const getFoods = async (category = "", search = "") => {
 };
 const SSRPage = async ({ searchParams }) => {
   const sp = await searchParams;
-  const data = await getFoods(sp.category,sp.search);
+  const data = await getFoods(sp.category, sp.search);
   const foods = data.data;
   return (
     <div className="container mx-auto mt-10 ">
-      <SearchFood />
-      <FilterFood />
+      <Suspense fallback={<p className="text-4xl text-red-600">Loading foods...</p>}>
+        <SearchFood />
+        <FilterFood />
+      </Suspense>
+
       <div className="grid grid-cols-3 mt-10 gap-4">
         {foods.length === 0 ? (
           <p className="text-center font-bold text-3xl mt-10">No Food Founds</p>
